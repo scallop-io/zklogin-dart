@@ -1,3 +1,9 @@
+## 0.8.0
+
+### Breaking
+
+- Require `sui_dart` `^0.15.0`.
+
 ## 0.7.0
 
 ### Breaking
